@@ -1,14 +1,6 @@
-# linux-day3 - User Management & Permissions
+# linux-day4 - File Permissions & Octal Numbers
 
-## Day 3 Journey - 04/04/2026
+## Day 4 Journey
 
-### Muc tieu
-Tao 5 user va phan quyen thu muc rieng biet
-
-### Cac lenh da dung
-useradd duy tam phuc hung cuong
-mkdir /home/duy /home/tam /home/phuc /home/hung /home/cuong
-chown duy:duy /home/duy ...
-
-### Ket qua
-ls -l /home/ -> 5 user 5 thu muc
+- Đã làm chủ lệnh chmod với hệ số Octal (640, 755).
+- Phân quyền thành công cho designer_note.txt và pack_product.sh.
