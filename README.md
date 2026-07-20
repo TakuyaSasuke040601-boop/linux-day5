@@ -1,6 +1,7 @@
-# linux-day4 - File Permissions & Octal Numbers
+# linux-day5 - Group Management & Shared Directory
 
-## Day 4 Journey
+## Day 5 Journey
 
-- Đã làm chủ lệnh chmod với hệ số Octal (640, 755).
-- Phân quyền thành công cho designer_note.txt và pack_product.sh.
+- Đã tạo nhóm: developers.
+- Thêm user duy và tam vào nhóm.
+- Tạo thư mục chung /home/shared_code và phân quyền 770 thành công.
