@@ -1,1 +1,0 @@
-Day 4: Học về chmod và số Octal
